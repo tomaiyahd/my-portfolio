@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<!-- This line above tells the browser this is a modern web page. -->
+<html lang="en">
+
+<!-- HEAD: information about the page. It doesn't show on the page itself. -->
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page fit phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The text shown on the browser tab -->
+  <title>My Portfolio</title>
+
+  <!-- STYLE: the CSS, which controls how everything looks -->
+  <style>
+    /* Colors saved in one place. Change them here and the whole page updates. */
+    :root {
+      color-scheme: light;
+      --background: #f3f6fb;
+      --text: #17223b;
+      --accent: #2546c7;
+      --note: #ffe27a;
+      --note-text: #17223b;
+    }
+
+    /* Different colors for people who use dark mode */
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --background: #121a2e;
+        --text: #e8edf8;
+        --accent: #9db2ff;
+        --note: #3d3818;
+        --note-text: #fff3b8;
+      }
+    }
+
+    /* The whole page: font, colors, and a centered column */
+    body {
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+      max-width: 40rem;        /* keeps lines easy to read */
+      margin: 0 auto;          /* centers the column */
+      padding: 2rem 1.25rem;   /* space around the edges */
+    }
+
+    /* The big heading */
+    h1 {
+      font-size: 2.5rem;
+      line-height: 1.15;
+      color: var(--accent);
+    }
+
+    /* Section headings, with a line underneath */
+    h2 {
+      margin-top: 3rem;
+      border-bottom: 3px solid var(--accent);
+    }
+
+    /* Links */
+    a { color: var(--accent); }
+
+    /* Each project looks like a sticky note */
+    .project {
+      background: var(--note);
+      color: var(--note-text);
+      padding: 0.25rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+
+<!-- BODY: everything people actually see -->
+<body>
+
+  <!-- HEADER: your introduction -->
+  <header>
+    <h1>Hi, I'm [your nickname].</h1>
+    <p>I'm learning to build things with AI.</p>
+  </header>
+
+  <!-- MAIN: the main content of the page -->
+  <main>
+
+    <!-- ABOUT ME section -->
+    <section>
+      <h2>About Me</h2>
+      <p>I like [an interest]. Right now I'm learning [a skill],
+         and someday I want to build [an idea].</p>
+    </section>
+
+    <!-- PROJECTS section -->
+    <section>
+      <h2>Projects</h2>
+
+      <!-- One project. Copy this whole block to add another. -->
+      <article class="project">
+        <h3>This portfolio</h3>
+        <p>My first website, made with HTML and CSS with help from AI.</p>
+      </article>
+
+      <article class="project">
+        <h3>My next project</h3>
+        <p>Coming soon: [what you want to make].</p>
+      </article>
+    </section>
+
+  </main>
+
+</body>
+</html>
